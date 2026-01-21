@@ -1,1 +1,1 @@
-# NLP-toxic-comment-classifiaction-project
+# NLP-toxic-comment-classification-project
